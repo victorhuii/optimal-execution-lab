@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 root=Path(__file__).resolve().parents[1];report=json.loads((root/'docs/evaluation.json').read_text());rows=[r for r in report['schedules'] if r['scenario']=='constant']
 fig,axes=plt.subplots(1,2,figsize=(12,4.7),layout='constrained');colors=['#999999','#7f9bab','#497a98','#286b67','#a46c31']
 for row,color in zip(rows,colors):
-    m=row['metrics'];axes[0].plot(range(61),[10000,*m['inventory_after_trade']],color=color,label=f"λ={m['risk_aversion']:g}")
+    m=row['metrics'];axes[0].step([0,*range(60),60],[10000,*m['inventory_after_trade'],0],where='post',color=color,label=f"λ={m['risk_aversion']:g}")
 axes[0].set(title='Same hypothetical market · different risk aversion',xlabel='Elapsed minutes',ylabel='Remaining shares');axes[0].legend(frameon=False)
 axes[1].plot([r['metrics']['standard_deviation'] for r in rows],[r['metrics']['expected_cost'] for r in rows],color='#286b67',marker='o')
 for row in (rows[0],rows[-1]):
