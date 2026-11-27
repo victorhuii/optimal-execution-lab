@@ -1,7 +1,7 @@
 # Optimal Execution Lab
 
 <!-- project-navigation:start -->
-[Architecture](docs/ARCHITECTURE.md) · [Design choices](docs/DECISIONS.md) · [Portfolio](docs/PORTFOLIO.md)
+[Architecture](docs/ARCHITECTURE.md) · [Design choices](docs/DECISIONS.md) · [Portfolio](docs/PORTFOLIO.md) · [Demo and deployment](docs/DEPLOYMENT.md)
 <!-- project-navigation:end -->
 
 A small numerical lab for scheduling a hypothetical single-asset sale under impact costs, inventory timing risk and per-interval liquidity limits. It solves a convex allocation problem, reports an objective-gap bound, and checks the result against separate numerical references and simulated cash proceeds.

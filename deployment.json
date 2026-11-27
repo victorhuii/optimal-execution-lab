@@ -1,0 +1,32 @@
+{
+  "repo": "optimal-execution-lab",
+  "title": "Optimal Execution Lab",
+  "summary": "Capacity-constrained sell scheduling with convex objective-gap bounds and independent cash-path validation.",
+  "image": "docs/assets/execution-study.png",
+  "image_kind": "Generated result figure",
+  "architecture": "docs/ARCHITECTURE.md",
+  "portfolio": "docs/PORTFOLIO.md",
+  "ownership": "Original implementation",
+  "evidence": "Analytic, KKT and integer-grid references plus hypothetical simulation checks.",
+  "limitation": "Almgren-Chriss-inspired model variant with hypothetical coefficients and no broker execution.",
+  "output": "site",
+  "deployment_doc": "docs/DEPLOYMENT.md",
+  "decisions_doc": "docs/DECISIONS.md",
+  "decisions": [
+    [
+      "Continuous capped-simplex allocation",
+      "Express completion and per-interval capacity in a small convex problem.",
+      "Fractional shares are not executable integer lots."
+    ],
+    [
+      "First-order gap stopping rule",
+      "Report a computed model suboptimality bound instead of accepting an arbitrary final iterate.",
+      "Floating-point feasibility and model assumptions limit the certificate."
+    ],
+    [
+      "Separate price-and-cash simulation",
+      "Check analytic cost moments without inserting those formulas into simulated proceeds.",
+      "Hypothetical parameters are not market calibration or measured execution savings."
+    ]
+  ]
+}
