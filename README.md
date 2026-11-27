@@ -1,5 +1,9 @@
 # Optimal Execution Lab
 
+<!-- project-navigation:start -->
+[Architecture](docs/ARCHITECTURE.md) · [Design choices](docs/DECISIONS.md) · [Portfolio](docs/PORTFOLIO.md)
+<!-- project-navigation:end -->
+
 A small numerical lab for scheduling a hypothetical single-asset sale under impact costs, inventory timing risk and per-interval liquidity limits. It solves a convex allocation problem, reports an objective-gap bound, and checks the result against separate numerical references and simulated cash proceeds.
 
 Original implementation inspired by Almgren–Chriss. All demonstration parameters are hypothetical. This is not a calibrated trading algorithm or evidence of execution savings.
