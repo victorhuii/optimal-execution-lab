@@ -32,6 +32,12 @@ Twelve tests cover capped-simplex projection against enumerated active sets; the
 
 The gap bound comes from convex first-order support: `f(x) − f(optimum) <= gradient(f,x) · (x − s)`, where `s` minimizes that linear function over the feasible capped simplex. This is a floating-point numerical bound for the declared model, not a guarantee about real-market execution.
 
+## Recorded hypothetical study
+
+Seven declared schedules include capacity constraints and 20,000 simulated cash paths each. All optimized schedules met the requested numerical gap bound within 68 iterations. These are model calculations, not market-calibrated savings. [Full results](docs/RESULTS.md) and [portfolio material](docs/PORTFOLIO.md).
+
+![Hypothetical cost–risk tradeoff](docs/assets/execution-study.png)
+
 ## Attribution
 
 The model is inspired by [Almgren and Chriss (2000), Optimal Execution of Portfolio Transactions](https://smallake.kr/wp-content/uploads/2016/03/optliq.pdf) (research manuscript, hosted mirror). Convex optimization principles are described in [Boyd and Vandenberghe, Convex Optimization](https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf). No upstream implementation was copied. Original code is MIT licensed.
