@@ -1,0 +1,3 @@
+# Rules
+
+Read PROJECT_SCOPE.md. Preserve precise units, trade/noise timing, capacity feasibility and complete-liquidation constraints. Temporary impact and risk must define a strictly convex finite objective. Report solver gap certificates and fail visibly when convergence or feasibility is not established. Compare numerical outputs to independent references, not just the optimizer itself. Independent cash simulation must agree with analytic mean/variance under the declared model. Treat all demo parameters as hypothetical, not empirically calibrated. No paid services or live trading. Use simple lowercase commits and push each completed milestone. CLI/report are primary; UI is optional.
